@@ -1,0 +1,9 @@
+.idea/
+*.wlf
+work/
+transcript
+*.vcd
+*.exe
+atm
+.DS_Store
+/CMakeLists.txt
